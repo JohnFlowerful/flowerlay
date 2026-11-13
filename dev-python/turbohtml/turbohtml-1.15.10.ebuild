@@ -8,9 +8,10 @@ DISTUTILS_USE_PEP517=meson-python
 PYPI_VERIFY_REPO="https://github.com/tox-dev/turbohtml"
 PYTHON_COMPAT=( python3_{12..15} )
 
-inherit distutils-r1 pypi
-
+# from `git submodule status tests/html5lib-tests`
 HTML5LIB_TESTS_COMMIT="9fb614afaa42ce8787840f057b32084308e76549"
+
+inherit distutils-r1 pypi
 
 DESCRIPTION="A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core"
 HOMEPAGE="
